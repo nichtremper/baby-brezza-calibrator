@@ -44,5 +44,13 @@ All issues from a code review were fixed:
 10. Single `selectFns[]` array replaces dual parallel index systems for keyboard nav
 11. `.combo-clear` has `:focus` outline; global button styles scoped to `.btn-primary`
 
+## Bug fix post-review (Session 001)
+Step list formatting was broken — bold `<strong>` tags inside `display: flex` list items were each becoming separate flex items, creating large gaps between words. Fixed by wrapping each `<li>`'s text content in a `<span>` so all content stays as one flex child.
+
+## Repo setup
+- GitHub repo: `nichtremper/baby-brezza-calibrator`
+- `screenshots/` added to `.gitignore`
+- Intended for GitHub Pages hosting (enable on `main` branch in repo settings)
+
 ## File location
-`/Users/nichtremper/git/index.html` — single file, no build step, no dependencies.
+`/Users/nichtremper/git/baby-brezza-calibrator/index.html` — single file, no build step, no dependencies.
